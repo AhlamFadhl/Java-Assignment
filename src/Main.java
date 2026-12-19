@@ -2,6 +2,7 @@ import javaAssignment.NumberAnalyzer;
 
 import java.util.Scanner;
 
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
@@ -65,16 +66,27 @@ public class Main {
                     break;
 
                 case 3:
-                    int testNumber2 = -3;
-                    String numberType2= NumberAnalyzer.checkNumberType(testNumber2);
-                    System.out.println(testNumber2+" is type : "+numberType2);
+                    System.out.print("Enter a number: ");
+                    try {
+                        int testNumber2 = Integer.parseInt(scanner.nextLine());
+                        String numberType2 = NumberAnalyzer.checkNumberType(testNumber2);
+                        System.out.println(testNumber2 + " is type : " + numberType2);
+                    }catch (Exception e){
+                        System.out.println("Input Not Allowed");
+                    }
                     break;
 
                 case 4:
-                    int number1=10;
-                    int number2=20;
-                    int result2= NumberAnalyzer.calculateSum(number1,number2);
-                    System.out.println("Sum of "+number1+" + "+number2+" = "+result2);
+                    try {
+                        System.out.print("Enter a First number: ");
+                        int number1 = Integer.parseInt(scanner.nextLine());
+                        System.out.print("Enter a Second number: ");
+                        int number2 = Integer.parseInt(scanner.nextLine());
+                        int result2 = NumberAnalyzer.calculateSum(number1, number2);
+                        System.out.println("Sum of " + number1 + " + " + number2 + " = " + result2);
+                    }catch (Exception e){
+                        System.out.println("Input Not Allowed");
+                    }
                     break;
 
                 case 5:
